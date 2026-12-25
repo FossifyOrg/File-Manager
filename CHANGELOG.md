@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.6.6] - 2026-12-25
+### Changed
+- Updated translations
+
 ## [1.6.5] - 2026-11-18
 ### Changed
 - Updated translations
@@ -154,7 +158,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#251]: https://github.com/FossifyOrg/File-Manager/issues/251
 [#267]: https://github.com/FossifyOrg/File-Manager/issues/267
 
-[Unreleased]: https://github.com/FossifyOrg/File-Manager/compare/1.6.5...HEAD
+[Unreleased]: https://github.com/FossifyOrg/File-Manager/compare/1.6.6...HEAD
+[1.6.6]: https://github.com/FossifyOrg/File-Manager/compare/1.6.5...1.6.6
 [1.6.5]: https://github.com/FossifyOrg/File-Manager/compare/1.6.4...1.6.5
 [1.6.4]: https://github.com/FossifyOrg/File-Manager/compare/1.6.3...1.6.4
 [1.6.3]: https://github.com/FossifyOrg/File-Manager/compare/1.6.2...1.6.3
